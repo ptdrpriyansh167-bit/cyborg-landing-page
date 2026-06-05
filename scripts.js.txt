@@ -1,0 +1,21 @@
+document.addEventListener('DOMContentLoaded', () => {
+    console.log("CYBER_CORE SYSTEM: INITIALIZED...");
+
+    const primaryButtons = document.querySelectorAll('.btn-primary');
+    
+    primaryButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Hum alert ko cool techy standard text me de rahe hain
+            alert("[SYSTEM NOTICE]: Augmentation sequence requested. Connecting to Cyber-Core Network...");
+        });
+    });
+
+    // dynamic console log just for fun text effect on cards
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            const title = card.querySelector('h3').innerText;
+            console.log(`[HUD SCAN]: Inspecting module -> ${title}`);
+        });
+    });
+});

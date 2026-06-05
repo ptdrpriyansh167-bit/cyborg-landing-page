@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER_CORE // Evolution</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Tech/Sci-Fi look -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Grid Effect -->
+    <div class="cyber-grid"></div>
+    <div class="glow-orb"></div>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo">CYBER<span>_CORE</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Augmentations</a>
+            <a href="#about">System</a>
+        </nav>
+        <button class="btn-primary trace-btn">Initialize</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="cyber-tag">PROJECT // NEURAL_LINK_v2.6</div>
+            <h1>BEYOND HUMAN <br><span class="glitch" data-text="CYBORG EVOLUTION">CYBORG EVOLUTION</span></h1>
+            <p>Upgrade your biological limitations. Integrate with advanced cybernetic systems, real-time neural processing, and quantum-enhanced reflexes.</p>
+            <div class="hero-actions">
+                <button class="btn-primary neon-glow">Augment Now</button>
+                <button class="btn-secondary">View Schematics</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <!-- Neon Cyborg Core Graphic -->
+            <div class="cyborg-hud">
+                <div class="circle-outer"></div>
+                <div class="circle-inner"></div>
+                <div class="core-status">SYSTEM: ONLINE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2 class="section-title">SYSTEM AUGMENTATIONS</h2>
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Neural Interface</h3>
+                <p>Direct brain-to-cloud connectivity with sub-1ms latency. Control reality with a thought.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">👁️</div>
+                <h3>Ocular HUD v4</h3>
+                <p>Advanced thermal, ultraviolet, and digital threat scanning directly overlaid on your vision.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3>Nano-Armor</h3>
+                <p>Sub-dermal carbon nanotube weave providing extreme ballistic and thermal protection.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
